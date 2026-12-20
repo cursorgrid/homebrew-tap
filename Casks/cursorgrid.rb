@@ -1,6 +1,6 @@
 cask "cursorgrid" do
-  version "0.1.2"
-  sha256 "ff77f8b632da12a9ec64dea44b54dd1cb772c160e20dc52c92303380a941ab6e"
+  version "0.1.3"
+  sha256 "0020e40b06c99ce7860abd8d672b20a6f418b367ed63e35ec3d5c13b70602acc"
 
   url "https://github.com/cursorgrid/homebrew-tap/releases/download/v#{version}/CursorGrid.dmg"
   name "CursorGrid"
